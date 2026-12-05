@@ -1,0 +1,36 @@
+fastapi>=0.115.0
+uvicorn>=0.32.0
+SQLAlchemy>=2.0.35
+alembic>=1.14.0
+pydantic>=2.9.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
+httpx>=0.27.0
+pytest>=8.3.0
+
+# Forensic & Media Analysis
+librosa>=0.10.2
+soundfile>=0.12.1
+mutagen>=1.47.0
+opencv-python-headless>=4.10.0
+pillow>=11.0.0
+numpy>=2.0.0
+pandas>=2.2.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+
+# Static Binary / APK Analysis
+androguard>=3.4.0a1
+pyaxmlparser>=0.3.31
+pefile>=2024.8.26
+yara-python>=4.5.0
+
+# Correlation & Reporting
+networkx>=3.4.0
+reportlab>=4.2.0
+
+# Optional AI / Explainability (auto-detected if installed)
+# torch
+# transformers
+# shap
+# openai-whisper

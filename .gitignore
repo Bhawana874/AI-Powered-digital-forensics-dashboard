@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Environment & Secrets
+.env
+
+# Storage & Large Binary Artifacts
+storage/originals/*
+storage/working/*
+storage/reports/*
+storage/exports/*
+storage/evidence/*
+storage/analysis/*
+storage/temp/*
+storage/*.db
+storage/*.db-shm
+storage/*.db-wal
+!storage/**/.gitkeep
+datasets/
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.pkl
+models/*.joblib
